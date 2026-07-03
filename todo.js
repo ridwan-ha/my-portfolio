@@ -1,28 +1,23 @@
-// find elements in HTML
 const todoInput = document.getElementById('todo-input');
 const todoListUL = document.getElementById('todo-list');
 const addButton = document.getElementById('add-button');
 
-loadTasks();
-
-addButton.addEventListener('click', function(){
-
-  const taskText = todoInput.value;
-
-  if(taskText === ''){
-    return;
-  }
-
-  addTaskToPage(taskText, false);
-  saveTask(taskText);
-  todoInput.value = '';
-});
+if(addButton){
+  loadTasks();
+  addButton.addEventListener('click', function(){
+    const taskText = todoInput.value;
+    if(taskText === ''){
+      return;
+    }
+    addTaskToPage(taskText, false);
+    saveTask(taskText);
+    todoInput.value = '';
+  });
+}
 
 function addTaskToPage(taskText, isChecked){
-
   const newTask = document.createElement('li');
   newTask.className = 'todo';
-
   newTask.innerHTML = `
     <input type="checkbox" onchange="markDone(this)" ${isChecked ? 'checked' : ''}>
     <span class="todo-text" style="${isChecked ? 'text-decoration:line-through; color:var(--secondary-color)' : ''}">${taskText}</span>
@@ -32,7 +27,6 @@ function addTaskToPage(taskText, isChecked){
       </svg>
     </button>
   `;
-
   todoListUL.appendChild(newTask);
 }
 
@@ -41,7 +35,6 @@ function saveTask(taskText){
   tasks.push({ text: taskText, completed: false });
   localStorage.setItem('tasks', JSON.stringify(tasks));
 }
-
 
 function loadTasks(){
   let tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
@@ -67,4 +60,58 @@ function deleteTask(button, taskText){
   let tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
   tasks = tasks.filter(function(t){ return t.text !== taskText; });
   localStorage.setItem('tasks', JSON.stringify(tasks));
+}
+
+const form = document.getElementById("media-section");
+
+if(form){
+  const text = document.getElementById("text");
+  const nameerror = document.getElementById("nameerror");
+  const email = document.getElementById("mail");
+  const mailerror = document.getElementById("mailerror");
+  const phone = document.getElementById("phone");
+  const phoneerror = document.getElementById("phoneerror");
+  const msg = document.getElementById("msg");
+  const msgerror = document.getElementById("msgerror");
+
+  form.addEventListener("submit", function(event){
+    event.preventDefault();
+
+    let valid = true;
+
+    nameerror.textContent = "";
+    mailerror.textContent = "";
+    phoneerror.textContent = "";
+    msgerror.textContent = "";
+
+    if(text.value.trim() === ""){
+      nameerror.textContent = "Name empty! enter your name.";
+      valid = false;
+      setTimeout(()=>{ nameerror.textContent = ""; }, 9000);
+    }
+
+    const emailPattern = /@.*\.com/;
+    if(!emailPattern.test(email.value)){
+      mailerror.textContent = "Invalid email format!";
+      valid = false;
+      setTimeout(()=>{ mailerror.textContent = ""; }, 9000);
+    }
+
+    const phonePattern = /^\d{10}$/;
+    if(!phonePattern.test(phone.value.trim())){
+      phoneerror.textContent = "Invalid phone number! Please enter a 10-digit number.";
+      valid = false;
+      setTimeout(()=>{ phoneerror.textContent = ""; }, 9000);
+    }
+
+    if(msg.value.trim() === ""){
+      msgerror.textContent = "Please enter a message.";
+      valid = false;
+      setTimeout(()=>{ msgerror.textContent = ""; }, 9000);
+    }
+
+    if(valid){
+      form.submit();
+    }
+  });
 }
