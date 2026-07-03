@@ -22,25 +22,29 @@
   </nav>
   </header>
  <img id="spinning-animation" src="file/avatar.svg">
-  <form class="media-section">
+ <form class="media-section" id="media-section">
     <div  class="sect">
         <label class="label" for="text" >Name</label><br>
-        <input class="input" type="text" id="text" placeholder="Ridwan" required>
+        <input class="input" type="text" id="text" placeholder="Ridwan" >
+        <p class="error" id="nameerror"></p>
    </div>
    <div>
      <label class="label" for="mail" >Email</label><br>
-    <input class="input" type="email" id="mail" placeholder="r.hassan8361@email.com" required>
+    <input class="input" type="email" id="mail" placeholder="r.hassan8361@email.com">
+    <p class="error" id="mailerror"></p>
     </div>
     <div>
     <label class="label" for="phone" >Phone</label><br>
-    <input class="input" type="tel" id="phone" placeholder="09023268343" maxlength="11" required>
+    <input class="input" type="tel" id="phone" placeholder="09023268343" maxlength="11">
+    <p class="error" id="phoneerror"></p>
     </div>
     <div>
     <label class="label" for="msg" >Messege</label><br>
     <textarea class="text" id="msg" placeholder="write me a message here"></textarea>
+    <p class="error" id="msgerror"></p>
     </div>
       <div>
-            <button class="button" type="submit">Submit</button>
+            <button id="submit" class="button" type="submit">Submit</button>
             <button class="button" type="reset">Reset</button>
         </div>
   </form>
