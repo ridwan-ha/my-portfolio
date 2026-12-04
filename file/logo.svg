@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <!-- O: outer ring -->
+  <circle cx="100" cy="100" r="88" fill="none" stroke="url(#grad)" stroke-width="10"/>
+  <!-- P: letter inside -->
+  <path d="M78 138 V62 H106 A19 19 0 0 1 106 100 H78"
+        fill="none" stroke="url(#grad)" stroke-width="14"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- AI spark -->
+  <path d="M152 30 Q154 48 170 50 Q154 52 152 70 Q150 52 134 50 Q150 48 152 30 Z"
+        fill="url(#grad)"/>
+</svg>
