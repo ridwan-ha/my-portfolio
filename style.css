@@ -27,15 +27,16 @@ font-family: "Roboto", sans-serif;
 body{
   background-color: var(--backgroud);
   color: var(--text-color);
+  margin: 0;
 }
-@media(max-width: 500px) {
-  body {
-    position: unset;
-    width: 100%;
-    margin-top: 10px;
-    padding: 15px;
-    height: auto;
-  }
+
+/* Clear outline for keyboard users (Tab key) on every link and button */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
 }
 
 header{
@@ -45,15 +46,15 @@ header{
   position: sticky;
   padding: 0 20px;
   top: 0%;
-  z-index: 100; 
+  z-index: 100;
   background-color: var(--primary-color) ;
+  border-bottom: 1px solid var(--border-color);
   flex-wrap: wrap;
-  cursor: pointer;
   color: var(--text-color);
 }
-header:hover{
-box-shadow: 0px 0px 10px var(--accent-color), 0px 0px 10px var(--accent-color);
-border-radius: 10px;
+header > img{
+  max-width: 75%;
+  height: auto;
 }
 #links{
   display: flex;
@@ -67,10 +68,56 @@ border-radius: 10px;
   font-size:clamp(0.9rem, 1.5vw, 1.1rem);
   text-decoration: none;
   color: var(--text-color);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
 }
 
 .navf:hover{
 color: var(--accent-color);
+}
+
+/* The page you are on (set with aria-current="page" in the HTML) */
+.navf[aria-current="page"]{
+  color: var(--accent-color);
+  border-bottom-color: var(--accent-color);
+}
+
+/* ☰ button: hidden on wide screens, shown on phones (see media query below) */
+.menu-toggle{
+  display: none;
+  background: none;
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--accent-color);
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .menu-toggle{
+    display: block;
+  }
+  #links{
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-bottom: 10px;
+  }
+  #links.open{
+    display: flex;
+  }
+  .navf{
+    font-size: 1.1rem;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--secondary-color);
+  }
+  .navf[aria-current="page"]{
+    border-bottom-color: var(--border-color);
+  }
 }
 
 footer{
@@ -84,10 +131,7 @@ footer{
   padding: 20px;
   height: auto;
   text-align: center;
-  cursor: pointer;
-}
-footer:hover{
-  box-shadow: 0px 0px 10px var(--accent-color), 0px 0px 10px var(--accent-color);
+  border-top: 1px solid var(--border-color);
 }
 
 .text-link{
@@ -103,13 +147,9 @@ footer:hover{
   margin: 0 auto;
   border-radius: 1000px;
   border: 5px double gold;
-  cursor: pointer;
   max-width:300px ;
   width: clamp(100px, 15vw, 300px);
   height: auto;
-}
-#profile-pic:hover{
-box-shadow: 0px 0px 10px var(--accent-color), 0px 0px 10px var(--accent-color);
 }
 
 h2{
@@ -123,18 +163,6 @@ h2{
   flex-wrap: wrap;
 }
 
-#spinning-animation{
-  border-radius: 1000px;
-  height: auto;
-  animation: ppp infinite linear  5s;
-  max-width:200px;
-  width: clamp(120px, 15vw, 200px);
-}
-
-@keyframes ppp{
- 100%{transform:rotateX(360deg)}
-}
-
 #wel{
   display: block;
   max-width: 800px;
@@ -142,9 +170,8 @@ h2{
   height: auto;
   margin: 0 auto;
   text-align: center;
-  padding:20px;  
+  padding:20px;
   color: var(--text-color);
-  cursor: pointer;
    font: inherit;
   font-size: clamp(1rem, 1.5vw, 1.2rem);
   background-color:var(--secondary-color);
@@ -152,10 +179,6 @@ h2{
   backdrop-filter: blur(10px);              
   box-shadow: 0px 0px 15px rgba(0, 255, 205, 0.1),inset 0px 0px 20px rgba(0, 255, 205, 0.03);
 
-}
-
-#wel:hover{
-  box-shadow: 0px 0px 10px var(--accent-color), 0px 0px 10px var(--accent-color);
 }
 
 .all-text-in-box{
@@ -166,7 +189,6 @@ h2{
   padding: 20px;
   width:clamp( 100px, 80%, 800px);
   color: var(--text-color);
-  cursor: pointer;
   font: inherit;
   font-size: clamp(1rem, 1.5vw, 1.2rem);
    background-color: var(--secondary-color);
@@ -176,34 +198,60 @@ h2{
 
 }
 
-.all-text-in-box:hover{
-  box-shadow: 0px 0px 10px var(--accent-color), 0px 0px 10px var(--accent-color);
+/* Only cards with links react to the mouse, so visitors can tell what is clickable */
+.project-card{
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.project-card:hover{
+  border-color: var(--accent-color);
+  box-shadow: 0px 0px 15px var(--shadow-glow);
 }
 
-.table {
-  margin: auto;
-  border-collapse: collapse;
-  width: 80%;
-  cursor: pointer;
+/* Skill cards (home page) */
+.skills-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  width: clamp(100px, 80%, 800px);
+  margin: 0 auto;
 }
 
-.table th,
-.table td {
-  border: 2px solid var(--secondary-color);
-  padding: 12px 20px;
-  text-align: left;
-  font: inherit;
-}
-.table td:hover{
-  background-color: var(--accent-color);
-  border:none;
-  color:var(--backgroud);
-
-}
-
-.table th {
+.skill-card{
   background-color: var(--secondary-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px 18px;
 }
+
+.skill-card h3{
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.skill-level{
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: var(--muted-text);
+}
+
+.skill-bar{
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 1000px;
+  overflow: hidden;
+}
+
+.skill-bar span{
+  display: block;
+  height: 100%;
+  background-color: var(--accent-color);
+  border-radius: 1000px;
+}
+
+.lvl-beginner{ width: 33%; }
+.lvl-basic-int{ width: 50%; }
+.lvl-intermediate{ width: 67%; }
 
 /*page 2 "about*/
 .icon{
@@ -230,9 +278,6 @@ font-size: 25px;
   max-width: 500px;
   width: 50%;
   height: auto;
-}
-.cert:hover{
-  box-shadow:0px 0px 20px var(--shadow-soft), 0px 0px 40px var(--shadow-glow);
 }
 
 /* page 4 todo */
@@ -307,12 +352,11 @@ font-size: 25px;
   display: flex;
   align-items: center;
   gap: 10px;
-  cursor: pointer;
-  box-shadow: 0px 0px 10px var(--shadow-glow);
+  transition: border-color 0.2s;
 }
 
 .todo:hover {
-  box-shadow: 0px 0px 10px var(--accent-color);
+  border-color: var(--border-color);
 }
 .todo input[type="checkbox"] {
   display: block;
@@ -458,68 +502,11 @@ font-size: 25px;
   color: var(--error-color);
   font-size: 14px;
   font-weight: 500;
+  margin: 0;
 }
-.media-intro {
-  text-align: center;
-  padding: 40px 20px 10px;
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-.media-intro h2 {
-  font-size: 28px;
-  color: var(--accent-color);
-  text-transform: uppercase;
-  margin-bottom: 10px;
-  font-family: "Audiowide", sans-serif;
-  font-weight: 200;
-  font-style: normal;
-  color: var(--accent-color);
-}
-
-.last-img {
-  display: flex;
-  justify-content: center;
-  gap: 20px; 
-  flex-wrap: wrap; 
-  cursor: pointer;
-}
-
-.last-img a.img{
-  width: 45%; 
-  height: auto;  
-  border-radius: 10px;
-}
-.omo{
-  border-radius: 10px;
-}
-#audio {
- display: flex;
- justify-content: center;
- align-items: center;
-  margin: 0 auto;
-  padding: 20px;
-}
-#vd{
-  display: block;
-  margin: 0 auto;
-  padding: 20px;
-  border-radius: 10px;
-  max-width: 850px;
-  width: 70%;
-  height: auto;
-  flex-wrap: wrap;
-}
-
 @media (max-width: 480px)  {
   header{
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    width: auto;
-    padding: 15px;
+    padding: 10px 15px;
   }
 
   #profile-pic{
@@ -537,20 +524,20 @@ font-size: 25px;
     width: 70%;
     height: auto;
   }
-#spinning-animation{
-  width: 30%;
+  /* Boxes use almost the full width, with a small gap from the screen edge */
+  .all-text-in-box,
+  #wel,
+  .skills-grid{
+    width: calc(100% - 24px);
   }
-  .all-text-in-box{
-    width: 100%;
-    height: 60%;
+  .contact-form{
+    width: calc(100% - 24px);
+    padding: 20px;
   }
 
-  #aca{
-    font-size: 1rem;
-  }
-  #vd{
-    width: 100%;
-    height: auto;
+  #aca,
+  .page-title{
+    font-size: 1.4rem;
   }
 
   footer{
@@ -563,7 +550,14 @@ font-size: 25px;
 .tagline {
   text-align: center;
   color: var(--muted-text);
-  margin: -20px 0 20px;
+  margin: -12px 0 20px;
+  padding: 0 15px;
+}
+
+@media (max-width: 480px) {
+  .tagline {
+    margin-top: 6px;
+  }
 }
 
 .hero-links,
