@@ -6,7 +6,7 @@
   <meta name="author" content="Ridwan Hassan Abdulazeez">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <title>Academic Planner</title>
 </head>
@@ -22,26 +22,17 @@
   </nav>
   </header>
   
-<img id="spinning-animation" src="file/avatar.svg">
-  <h1 id="aca" margin-top:20px;">ACADEMIC PLANNER</h1>
+<img id="spinning-animation" src="file/avatar.svg" alt="">
+  <h1 id="aca">ACADEMIC PLANNER</h1>
   <section class="all-text-in-box">
-    <form>
+    <form id="todo-form">
+      <label for="todo-input" class="visually-hidden">New task</label>
       <input id="todo-input" type="text" placeholder="Add a new task..." autocomplete="off">
-      <button id="add-button" type="button">ADD</button>
+      <button id="add-button" type="submit">ADD</button>
     </form>
 
     <br>
-    <ul id="todo-list">
-      <li class="todo">
-        <input type="checkbox" onchange="markDone(this)">
-        <span class="todo-text">my sample task</span>
-        <button class="delete-button" type="button" onclick="deleteTask(this)">
-          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
-            <path d="M280-120q-33 0-56.5-23.5T200-200v-520h-40v-80h200v-40h240v40h200v80h-40v520q0 33-23.5 56.5T680-120H280Zm400-600H280v520h400v-520ZM360-280h80v-360h-80v360Zm160 0h80v-360h-80v360ZM280-720v520-520Z"/>
-          </svg>
-        </button>
-      </li>
-    </ul>
+    <ul id="todo-list"></ul>
   </section>
   <br>
   <br>

@@ -6,6 +6,10 @@
   --text-color:#F9F9F9;
   --border-color: rgba(0, 255, 205, 0.3);
   --visited:rgb(45, 45, 236);  /* for hover effects */
+  --shadow-soft: rgba(0, 255, 205, 0.25);
+  --shadow-glow: rgba(0, 255, 205, 0.12);
+  --muted-text: #8a8f98;
+  --error-color: #ff6b6b;
 }
 
 html{
@@ -101,7 +105,7 @@ footer:hover{
   border: 5px double gold;
   cursor: pointer;
   max-width:300px ;
-  width:clamp(100px 15vw 300px);
+  width: clamp(100px, 15vw, 300px);
   height: auto;
 }
 #profile-pic:hover{
@@ -121,11 +125,10 @@ h2{
 
 #spinning-animation{
   border-radius: 1000px;
-  width:clamp( 10px 20vw 10px);
   height: auto;
   animation: ppp infinite linear  5s;
   max-width:200px;
-  width:clamp(120px 15vw 200px)
+  width: clamp(120px, 15vw, 200px);
 }
 
 @keyframes ppp{
@@ -143,7 +146,7 @@ h2{
   color: var(--text-color);
   cursor: pointer;
    font: inherit;
-  font-size: clamp(0.9rem 5vw 2rem);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
   background-color:var(--secondary-color);
   border: 1px solid var(--border-color); 
   backdrop-filter: blur(10px);              
@@ -165,7 +168,7 @@ h2{
   color: var(--text-color);
   cursor: pointer;
   font: inherit;
-  font-size: clamp(0.9rem 5vw 2rem);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
    background-color: var(--secondary-color);
   border: 1px solid var(--border-color); 
   backdrop-filter: blur(10px);              
@@ -203,10 +206,14 @@ h2{
 }
 
 /*page 2 "about*/
-#icon{
+.icon{
 margin-left: 0%;
 color:var(--accent-color);
 font-size: 25px;
+}
+
+.spaced-list li{
+  margin-bottom: 12px;
 }
 
 .msec{
@@ -224,14 +231,27 @@ font-size: 25px;
   width: 50%;
   height: auto;
 }
-#cert:hover{
+.cert:hover{
   box-shadow:0px 0px 20px var(--shadow-soft), 0px 0px 40px var(--shadow-glow);
 }
 
 /* page 4 todo */
 
-form {
-  position: relative;
+#todo-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Hides a label visually but keeps it for screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 #todo-input {
@@ -306,6 +326,10 @@ form {
   font-size: 1rem;
   color: var(--text-color);
 }
+.todo.done .todo-text {
+  text-decoration: line-through;
+  color: var(--muted-text);
+}
 .delete-button {
   padding: 8px;
   background: none;
@@ -342,9 +366,9 @@ form {
     width: 100%;
   }
 }
-/* page4*/
- 
-form {
+/* page 5 contacts */
+
+.contact-form {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -359,7 +383,7 @@ form {
   backdrop-filter: blur(10px);
 }
 
-form div {
+.contact-form div {
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -422,7 +446,7 @@ form div {
   background-color: var(--text-color);
 }
 
-form div:last-child {
+.contact-form .form-buttons {
   display: flex;
   flex-direction: row;
   gap: 10px;
@@ -431,7 +455,7 @@ form div:last-child {
 
 .error {
    font: inherit;
-  color: white;
+  color: var(--error-color);
   font-size: 14px;
   font-weight: 500;
 }
