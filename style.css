@@ -176,7 +176,9 @@ header{
 
 .btn-link,
 .button{
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   padding: 11px 22px;
   font-family: inherit;
   font-stretch: 112%;
@@ -199,6 +201,8 @@ header{
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px 0 var(--ink);
 }
+.btn-link .ico-li{ fill: #0A66C2; }
+.btn-link:hover .ico-li{ fill: currentColor; }
 .btn-link:active,
 .button:active{
   transform: translate(2px, 2px);
@@ -327,10 +331,33 @@ footer{
 footer p{ margin: 0; }
 .footer-links{
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
+  gap: 12px;
 }
-footer .text-link:hover{ color: #FF5A4E; }
+
+/* GitHub, LinkedIn and email logos */
+.ico{
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  fill: currentColor;
+}
+.icon-link{
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-size: 1.3rem;
+  color: var(--paper-light);
+  border: 2px solid var(--paper-light);
+  border-radius: 50%;
+  transition: background-color .15s, color .15s, transform .15s;
+}
+.icon-link:hover{
+  color: var(--ink);
+  background: var(--paper-light);
+  transform: translateY(-2px);
+}
+.icon-link:hover .ico-li{ fill: #0A66C2; }
 
 /* =========================================================
    Home page
