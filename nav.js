@@ -6,11 +6,9 @@ const navLinks = document.getElementById('links');
 
 if (menuButton && navLinks) {
   menuButton.addEventListener('click', function () {
-    // toggle() adds the class if missing, removes it if present, and returns the new state.
     const isOpen = navLinks.classList.toggle('open');
-    // aria-expanded tells screen readers whether the menu is open.
     menuButton.setAttribute('aria-expanded', isOpen);
     menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-    menuButton.innerHTML = isOpen ? '&#10005;' : '&#9776;'; // ✕ or ☰
+    menuButton.textContent = isOpen ? '✕' : '☰';
   });
 }

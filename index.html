@@ -2,13 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="author" content="Ridwan Hassan Abdulazeez">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ridwan Hassan Abdulazeez | Networking &amp; Cybersecurity Portfolio</title>
   <meta name="description" content="Portfolio of Ridwan Hassan Abdulazeez, a Computer Science student at MIVA Open University focused on networking, cybersecurity and web development. Projects, Cisco certifications and CV.">
+  <meta name="author" content="Ridwan Hassan Abdulazeez">
   <meta name="theme-color" content="#ECECE8">
-  <link rel="icon" href="file/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="file/logo.svg" type="image/svg+xml">
   <link rel="icon" href="file/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="file/apple-touch-icon.png">
+  <link rel="canonical" href="https://ridwan-ha.github.io/my-portfolio/">
   <!-- Link preview (WhatsApp, LinkedIn, X, etc.) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ridwan Hassan Abdulazeez">
@@ -22,15 +24,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Caveat:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
-  <title>Ridwan Hassan Abdulazeez | Networking &amp; Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Caveat:wght@500&display=swap">
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="nav.js?v=8" defer></script>
 </head>
 <body>
   <header>
-    <a class="brand" href="index.html">Ridwan<span aria-hidden="true">✶</span>H.A.</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu">&#9776;</button>
-    <nav id="links">
+    <a class="brand" href="index.html" aria-label="Ridwan Hassan Abdulazeez, home"><img src="file/logo.svg" alt="" width="34" height="34">Ridwan<span aria-hidden="true">✶</span>H.A.</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu">☰</button>
+    <nav id="links" aria-label="Main">
       <a class="navf" href="index.html" aria-current="page">Home</a>
       <a class="navf" href="about.html">About</a>
       <a class="navf" href="project.html">Projects</a>
@@ -45,7 +47,7 @@
         <p class="hero-top"><span>Networking / Cybersecurity</span><span>2026</span></p>
         <h1 class="hero-title display">
           <span class="visually-hidden">Ridwan Hassan Abdulazeez: Portfolio</span>
-          <span aria-hidden="true">PORTF<span class="hero-o"><img src="file/ridwan-portrait.jpeg" alt=""></span>LIO</span>
+          <span aria-hidden="true">PORTF<span class="hero-o"><img src="file/ridwan-face.jpg" alt="" width="320" height="320"></span>LIO</span>
         </h1>
         <p class="hero-note" aria-hidden="true">
           <svg viewBox="0 0 26 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -65,16 +67,14 @@
 
     <!-- Intro: photo | hello + education | skills + certifications -->
     <section class="intro" aria-label="About Ridwan">
-      <div class="intro-col-1">
-        <div class="frame">
-          <span class="frame-label" aria-hidden="true">ridwan.jpeg &nbsp; 300 × 400</span>
-          <img src="file/ridwan-cap.jpeg" alt="Photo of Ridwan Hassan Abdulazeez in a traditional embroidered cap" width="571" height="1080">
-          <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
-          <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
-        </div>
+      <div class="frame">
+        <span class="frame-label" aria-hidden="true">ridwan.jpeg &nbsp; 300 × 400</span>
+        <img src="file/ridwan-cap.jpeg" alt="Photo of Ridwan Hassan Abdulazeez in a traditional embroidered cap" width="571" height="1080">
+        <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
+        <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
       </div>
 
-      <div class="intro-col-2">
+      <div>
         <h2 class="hello-title">Hello</h2>
         <p class="lead">Hi, I'm Ridwan Hassan Abdulazeez.</p>
         <p>Welcome to my portfolio. Here you'll find my journey, skills and projects as I work toward a career in
@@ -86,38 +86,26 @@
         <p>I'm looking for an IT internship where I can contribute, keep learning and add value.</p>
 
         <h2>Education</h2>
-        <div class="entry">
-          <strong>B.Sc. Computer Science (200 Level)</strong>
-          <span>MIVA Open University</span>
-        </div>
+        <p class="entry"><strong>B.Sc. Computer Science (200 Level)</strong><span>MIVA Open University</span></p>
       </div>
 
-      <div class="intro-col-3">
+      <div class="intro-side">
         <h2>Skills</h2>
         <ul class="skill-list">
-          <li><span class="tile t-html" aria-hidden="true">HT</span><span><span class="skill-name">HTML &amp; CSS</span><span class="skill-level">Intermediate</span></span></li>
-          <li><span class="tile t-net" aria-hidden="true">Nw</span><span><span class="skill-name">Networking Fundamentals</span><span class="skill-level">Intermediate</span></span></li>
-          <li><span class="tile t-pen" aria-hidden="true">Pt</span><span><span class="skill-name">Penetration Testing</span><span class="skill-level">Basic to Intermediate</span></span></li>
-          <li><span class="tile t-sec" aria-hidden="true">Cs</span><span><span class="skill-name">Cybersecurity Concepts</span><span class="skill-level">Beginner</span></span></li>
-          <li><span class="tile t-lnx" aria-hidden="true">Lx</span><span><span class="skill-name">Linux Command Line</span><span class="skill-level">Beginner</span></span></li>
-          <li><span class="tile t-js" aria-hidden="true">Js</span><span><span class="skill-name">JavaScript</span><span class="skill-level">Beginner</span></span></li>
-          <li><span class="tile t-py" aria-hidden="true">Py</span><span><span class="skill-name">Python</span><span class="skill-level">Beginner</span></span></li>
-          <li><span class="tile t-java" aria-hidden="true">Jv</span><span><span class="skill-name">Java</span><span class="skill-level">Beginner</span></span></li>
+          <li><span class="tile t-html" aria-hidden="true">HT</span><span><b>HTML &amp; CSS</b><small>Intermediate</small></span></li>
+          <li><span class="tile t-net" aria-hidden="true">Nw</span><span><b>Networking Fundamentals</b><small>Intermediate</small></span></li>
+          <li><span class="tile t-pen" aria-hidden="true">Pt</span><span><b>Penetration Testing</b><small>Basic to Intermediate</small></span></li>
+          <li><span class="tile t-sec" aria-hidden="true">Cs</span><span><b>Cybersecurity Concepts</b><small>Beginner</small></span></li>
+          <li><span class="tile t-lnx" aria-hidden="true">Lx</span><span><b>Linux Command Line</b><small>Beginner</small></span></li>
+          <li><span class="tile t-js" aria-hidden="true">Js</span><span><b>JavaScript</b><small>Beginner</small></span></li>
+          <li><span class="tile t-py" aria-hidden="true">Py</span><span><b>Python</b><small>Beginner</small></span></li>
+          <li><span class="tile t-java" aria-hidden="true">Jv</span><span><b>Java</b><small>Beginner</small></span></li>
         </ul>
 
         <h2>Certifications</h2>
-        <div class="entry">
-          <strong>Networking Basics</strong>
-          <span>Cisco Networking Academy</span>
-        </div>
-        <div class="entry">
-          <strong>Introduction to Cybersecurity</strong>
-          <span>Cisco Networking Academy</span>
-        </div>
-        <div class="entry">
-          <strong>Getting Started with Cisco Packet Tracer</strong>
-          <span>Cisco Networking Academy</span>
-        </div>
+        <p class="entry"><strong>Networking Basics</strong><span>Cisco Networking Academy</span></p>
+        <p class="entry"><strong>Introduction to Cybersecurity</strong><span>Cisco Networking Academy</span></p>
+        <p class="entry"><strong>Getting Started with Cisco Packet Tracer</strong><span>Cisco Networking Academy</span></p>
       </div>
     </section>
 
@@ -167,6 +155,5 @@
       </nav>
     </footer>
   </div>
-  <script src="nav.js?v=5"></script>
 </body>
 </html>
