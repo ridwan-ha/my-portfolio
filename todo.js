@@ -54,7 +54,7 @@ function addTaskToPage(task) {
   deleteButton.type = 'button';
   deleteButton.setAttribute('aria-label', 'Delete task');
   deleteButton.innerHTML =
-    '<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">' +
+    '<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor">' +
     '<path d="' + TRASH_ICON_PATH + '"/></svg>';
   deleteButton.addEventListener('click', function () {
     deleteTask(task.id);

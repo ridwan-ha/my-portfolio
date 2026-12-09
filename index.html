@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Ridwan Hassan Abdulazeez">
   <meta name="description" content="Portfolio of Ridwan Hassan Abdulazeez, a Computer Science student at MIVA Open University focused on networking, cybersecurity and web development. Projects, Cisco certifications and CV.">
-  <meta name="theme-color" content="#101114">
+  <meta name="theme-color" content="#ECECE8">
   <link rel="icon" href="file/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="file/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="file/apple-touch-icon.png">
@@ -22,105 +22,151 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
   <title>Ridwan Hassan Abdulazeez | Networking &amp; Cybersecurity Portfolio</title>
 </head>
 <body>
   <header>
-     <img src="file/logo.svg.svg" alt="Ridwan Hassan Abdulazeez">
+    <a class="brand" href="index.html">Ridwan<span aria-hidden="true">✶</span>H.A.</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu">&#9776;</button>
     <nav id="links">
- <a class="navf" href="index.html" aria-current="page" target="_self" title="home page"><div >Home</div></a>
-  <a class="navf" href="about.html" target="_self" title="about Ridwan"><div>About</div></a>
-  <a class="navf" href="project.html" target="_self" title="my projects"><div>Projects</div></a>
-  <a class="navf" href="contacts.html" target="_self" title="my contacts"><div>Contacts</div></a>
-  </nav>
+      <a class="navf" href="index.html" aria-current="page">Home</a>
+      <a class="navf" href="about.html">About</a>
+      <a class="navf" href="project.html">Projects</a>
+      <a class="navf" href="contacts.html">Contacts</a>
+    </nav>
   </header>
-  <br>
-   <div>
-    <img id="profile-pic" src="file/profile-image.jpeg" alt="Photo of Ridwan Hassan Abdulazeez">
-    <h2>RIDWAN HASSAN ABDULAZEEZ</h2>
-    <p class="tagline">Computer Science Student | Networking &amp; Cybersecurity | IT Internship Candidate</p>
-    <div class="hero-links">
-      <a class="btn-link" href="Ridwan%20Abdulazeez%20Hassan%20-%20Resume.pdf" download>Download CV</a>
-      <a class="btn-link" href="https://github.com/ridwan-ha" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn-link" href="https://www.linkedin.com/in/ridwan-hassan-abdulazeez-81380129a/" target="_blank" rel="noopener">LinkedIn</a>
+
+  <main>
+    <!-- Hero: big PORTFOLIO title, photo in the O -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-top"><span>Networking / Cybersecurity</span><span>2026</span></p>
+        <h1 class="hero-title display">
+          <span class="visually-hidden">Ridwan Hassan Abdulazeez: Portfolio</span>
+          <span aria-hidden="true">PORTF<span class="hero-o"><img src="file/ridwan-portrait.jpeg" alt=""></span>LIO</span>
+        </h1>
+        <p class="hero-note" aria-hidden="true">
+          <svg viewBox="0 0 26 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 44c-9-6-11-18-3-38"/><path d="M5 12l7-7 5 9"/>
+          </svg>
+          that's me
+        </p>
+      </div>
+      <p class="stars" aria-hidden="true">✶ ✦ ♣</p>
+      <p class="tagline">Computer Science Student · Networking &amp; Cybersecurity · IT Internship Candidate</p>
+      <div class="hero-links">
+        <a class="btn-link btn-primary" href="Ridwan%20Abdulazeez%20Hassan%20-%20Resume.pdf" download>Download CV</a>
+        <a class="btn-link" href="https://github.com/ridwan-ha" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn-link" href="https://www.linkedin.com/in/ridwan-hassan-abdulazeez-81380129a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- Intro: photo | hello + education | skills + certifications -->
+    <section class="intro" aria-label="About Ridwan">
+      <div class="intro-col-1">
+        <div class="frame">
+          <span class="frame-label" aria-hidden="true">ridwan.jpeg &nbsp; 300 × 400</span>
+          <img src="file/ridwan-cap.jpeg" alt="Photo of Ridwan Hassan Abdulazeez in a traditional embroidered cap" width="571" height="1080">
+          <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
+          <span class="h"></span><span class="h"></span><span class="h"></span><span class="h"></span>
+        </div>
+      </div>
+
+      <div class="intro-col-2">
+        <h2 class="hello-title">Hello</h2>
+        <p class="lead">Hi, I'm Ridwan Hassan Abdulazeez.</p>
+        <p>Welcome to my portfolio. Here you'll find my journey, skills and projects as I work toward a career in
+          Networking and Cybersecurity.</p>
+        <p>I'm a 200 Level Computer Science student at MIVA Open University with hands-on experience in networking,
+          cybersecurity and web development. I don't just study concepts, I build with them: from simulating home
+          networks in Packet Tracer, to designing a digital logic control system, to building web apps like a
+          local-first code vault and this site.</p>
+        <p>I'm looking for an IT internship where I can contribute, keep learning and add value.</p>
+
+        <h2>Education</h2>
+        <div class="entry">
+          <strong>B.Sc. Computer Science (200 Level)</strong>
+          <span>MIVA Open University</span>
+        </div>
+      </div>
+
+      <div class="intro-col-3">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li><span class="tile t-html" aria-hidden="true">HT</span><span><span class="skill-name">HTML &amp; CSS</span><span class="skill-level">Intermediate</span></span></li>
+          <li><span class="tile t-net" aria-hidden="true">Nw</span><span><span class="skill-name">Networking Fundamentals</span><span class="skill-level">Intermediate</span></span></li>
+          <li><span class="tile t-pen" aria-hidden="true">Pt</span><span><span class="skill-name">Penetration Testing</span><span class="skill-level">Basic to Intermediate</span></span></li>
+          <li><span class="tile t-sec" aria-hidden="true">Cs</span><span><span class="skill-name">Cybersecurity Concepts</span><span class="skill-level">Beginner</span></span></li>
+          <li><span class="tile t-lnx" aria-hidden="true">Lx</span><span><span class="skill-name">Linux Command Line</span><span class="skill-level">Beginner</span></span></li>
+          <li><span class="tile t-js" aria-hidden="true">Js</span><span><span class="skill-name">JavaScript</span><span class="skill-level">Beginner</span></span></li>
+          <li><span class="tile t-py" aria-hidden="true">Py</span><span><span class="skill-name">Python</span><span class="skill-level">Beginner</span></span></li>
+          <li><span class="tile t-java" aria-hidden="true">Jv</span><span><span class="skill-name">Java</span><span class="skill-level">Beginner</span></span></li>
+        </ul>
+
+        <h2>Certifications</h2>
+        <div class="entry">
+          <strong>Networking Basics</strong>
+          <span>Cisco Networking Academy</span>
+        </div>
+        <div class="entry">
+          <strong>Introduction to Cybersecurity</strong>
+          <span>Cisco Networking Academy</span>
+        </div>
+        <div class="entry">
+          <strong>Getting Started with Cisco Packet Tracer</strong>
+          <span>Cisco Networking Academy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Torn black band with scrolling name -->
+    <div class="band-wrap">
+      <div class="band" aria-hidden="true">
+        <div class="marquee display">
+          <span>Ridwan Hassan <i>✶</i> Abdulazeez <i>✦</i> Networking <i>♣</i> Cybersecurity <i>✶</i></span>
+          <span>Ridwan Hassan <i>✶</i> Abdulazeez <i>✦</i> Networking <i>♣</i> Cybersecurity <i>✶</i></span>
+        </div>
+      </div>
+      <a class="sticker" href="contacts.html">Open to IT internships ✶</a>
     </div>
-   </div>
-  <br>
-<br>
-   <section id="wel">
-  <p>Hello, I'm Ridwan.
-    Welcome to my portfolio — here you'll find my journey, 
-    skills and projects as I work toward a career in 
-    Networking and Cybersecurity.</p>
-</section>
-<br>
-  <section class="all-text-in-box">
-  <p>I'm a 200 Level Computer Science student at MIVA Open University with hands-on experience in networking,
-    cybersecurity and web development. I hold Cisco Networking Academy certificates in Networking Basics,
-    Introduction to Cybersecurity and Getting Started with Cisco Packet Tracer.
-    I don't just study concepts, I build with them: from simulating home networks in Packet Tracer,
-    to designing a digital logic control system, to building web apps like a local-first code vault and this site.
-    I'm looking for an IT internship where I can contribute, keep learning and add value.
-    Below is a breakdown of the skills I've built so far.
-  </p>
-</section>
-<br>
-<h2>SKILLS</h2>
-<section class="skills-grid">
-  <div class="skill-card">
-    <h3>HTML &amp; CSS</h3>
-    <p class="skill-level">Intermediate</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-intermediate"></span></div>
+
+    <!-- Projects as polaroids -->
+    <section class="work">
+      <h2>The Work</h2>
+      <p>A few things I've designed and built.</p>
+      <div class="polaroids">
+        <a class="polaroid" href="project.html#water-tank">
+          <div class="polaroid-img"><span class="star" aria-hidden="true">✶</span><span class="num">01</span><span class="ptitle">Smart Water Tank System</span></div>
+          <p class="polaroid-cap">Water tank · digital logic</p>
+        </a>
+        <a class="polaroid" href="project.html#code-vault">
+          <div class="polaroid-img has-shot"><img src="file/shot-vault.jpg" alt="Screenshot of Ope' Code Vault, a learning library app" width="800" height="600" loading="lazy"><span class="num">02</span></div>
+          <p class="polaroid-cap">Ope' Code Vault · offline web app</p>
+        </a>
+        <a class="polaroid" href="project.html#oputa">
+          <div class="polaroid-img has-shot"><img src="file/shot-oputa.jpg" alt="Screenshot of the Precious Oputa creator portfolio website" width="800" height="600" loading="lazy"><span class="num">03</span></div>
+          <p class="polaroid-cap">Creator portfolio · live on Vercel</p>
+        </a>
+      </div>
+      <div class="hero-links work-cta">
+        <a class="btn-link btn-primary" href="project.html">See all projects</a>
+        <a class="btn-link" href="contacts.html">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer-wrap">
+    <footer>
+      <p>&copy; 2026 Ridwan Hassan Abdulazeez</p>
+      <nav class="footer-links" aria-label="Contact links">
+        <a class="text-link" href="mailto:r.hassan8361@miva.edu.ng">r.hassan8361@miva.edu.ng</a>
+        <a class="text-link" href="https://github.com/ridwan-ha" target="_blank" rel="noopener">GitHub</a>
+        <a class="text-link" href="https://www.linkedin.com/in/ridwan-hassan-abdulazeez-81380129a/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </footer>
   </div>
-  <div class="skill-card">
-    <h3>Networking Fundamentals</h3>
-    <p class="skill-level">Intermediate</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-intermediate"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>Penetration Testing</h3>
-    <p class="skill-level">Basic to Intermediate</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-basic-int"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>Cybersecurity Concepts</h3>
-    <p class="skill-level">Beginner</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-beginner"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>Linux Command Line</h3>
-    <p class="skill-level">Beginner</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-beginner"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>JavaScript</h3>
-    <p class="skill-level">Beginner</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-beginner"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>Python</h3>
-    <p class="skill-level">Beginner</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-beginner"></span></div>
-  </div>
-  <div class="skill-card">
-    <h3>Java</h3>
-    <p class="skill-level">Beginner</p>
-    <div class="skill-bar" aria-hidden="true"><span class="lvl-beginner"></span></div>
-  </div>
-</section>
-<br>
-<br>
- <footer>
-   <p>&copy; 2026 Ridwan Hassan Abdulazeez</p>
-   <nav class="footer-links" aria-label="Contact links">
-     <a class="text-link" href="mailto:r.hassan8361@miva.edu.ng">r.hassan8361@miva.edu.ng</a>
-     <a class="text-link" href="https://github.com/ridwan-ha" target="_blank" rel="noopener">GitHub</a>
-     <a class="text-link" href="https://www.linkedin.com/in/ridwan-hassan-abdulazeez-81380129a/" target="_blank" rel="noopener">LinkedIn</a>
-   </nav>
- </footer>
- <script src="nav.js?v=4"></script>
+  <script src="nav.js?v=5"></script>
 </body>
 </html>
